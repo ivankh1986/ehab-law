@@ -3,521 +3,664 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>איהאב ושות׳ | משרד עורכי דין</title>
-<meta name="description" content="איהאב ושות׳ – משרד עורכי דין בוטיק. ליווי משפטי אישי, מקצועי ונחוש בתחומי המקרקעין, המשפחה, הפלילי, העבודה והמסחרי. קבעו פגישת ייעוץ.">
+<title>איהאב חיראללה | משרד עורכי דין</title>
+<meta name="description" content="משרד עורכי דין בוטיק בהובלת עו״ד איהאב חיראללה. אסטרטגיה משפטית חדה, ליווי אישי ונחישות – מקרקעין, משפחה, פלילי, עבודה, מסחרי ונזיקין.">
+<meta name="theme-color" content="#0a0a0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Heebo:wght@300;400;500&display=swap" rel="stylesheet">
+<script>
+  document.documentElement.classList.add('js');
+  setTimeout(function(){ if(!window.__siteReady) document.documentElement.classList.remove('js'); }, 3500);
+</script>
 <style>
 :root{
-  --ink:#0d1420;
-  --ink-2:#141d2d;
-  --ink-3:#1c283c;
-  --paper:#f7f4ee;
-  --paper-2:#efe9de;
-  --line:#e2d9c8;
-  --gold:#c9a45c;
-  --gold-2:#e2c48a;
-  --gold-deep:#9c7a36;
-  --text:#1b2230;
-  --muted:#5d6676;
-  --on-ink:#ece6da;
-  --on-ink-muted:#a7adb9;
-  --radius:18px;
-  --shadow:0 30px 60px -30px rgba(13,20,32,.35);
-  --serif:"Frank Ruhl Libre", "David", serif;
-  --sans:"Heebo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --bg:#0a0a0b; --bg-2:#111113; --bg-3:#18181b;
+  --ivory:#f2ece1; --ivory-2:#e9e1d2;
+  --gold:#c8a96a; --gold-l:#ead3a0; --gold-d:#8f7340;
+  --on-dark:#ece5d8; --muted-dark:#8f897e; --line-dark:rgba(236,229,216,.12);
+  --ink:#141312; --muted-light:#6b655b; --line-light:rgba(20,19,18,.14);
+  --display:"Bellefair","Frank Ruhl Libre",serif;
+  --serif:"Frank Ruhl Libre","David",serif;
+  --latin:"Cormorant Garamond",Georgia,serif;
+  --sans:"Heebo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --ease:cubic-bezier(.19,1,.22,1);
+  --gutter:clamp(16px,4vw,56px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--paper);color:var(--text);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,svg{display:block;max-width:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--sans);background:var(--bg);color:var(--on-dark);font-size:17px;line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--gold);color:var(--ink)}
 a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;top:-60px;right:16px;background:var(--gold);color:var(--ink);padding:10px 18px;border-radius:10px;z-index:100;font-weight:700}
+button,input,select,textarea{font:inherit;color:inherit;background:none;border:0}
+button{cursor:pointer}
+svg{display:block}
+:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+.skip{position:fixed;top:-80px;right:16px;z-index:999;background:var(--gold);color:var(--ink);padding:10px 18px;font-weight:500}
 .skip:focus{top:16px}
-.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.18em;color:var(--gold-deep);font-weight:500}
-.eyebrow::before{content:"";width:32px;height:1px;background:currentColor}
-.on-ink .eyebrow{color:var(--gold)}
-h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;letter-spacing:-.01em}
-h2{font-size:clamp(32px,4.4vw,52px);margin:14px 0 18px}
-.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:620px}
-.on-ink .lead{color:var(--on-ink-muted)}
-section{padding:clamp(80px,11vw,140px) 0}
+.wrap{width:100%;max-width:1480px;margin-inline:auto;padding-inline:var(--gutter)}
+.gold-text{background:linear-gradient(100deg,var(--gold-d) 0%,var(--gold-l) 35%,var(--gold) 55%,var(--gold-d) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 9s ease-in-out infinite}
+@keyframes shimmer{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+.latin{font-family:var(--latin);font-style:italic;letter-spacing:.02em}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.22em;color:var(--gold);font-weight:400}
+.eyebrow .idx{font-family:var(--latin);font-style:italic;font-size:17px;letter-spacing:0}
+.eyebrow::after{content:"";flex:0 0 56px;height:1px;background:currentColor;opacity:.6}
+.light .eyebrow{color:var(--gold-d)}
+h1,h2,h3{font-weight:400}
+.h2{font-family:var(--display);font-size:clamp(46px,7vw,112px);line-height:.98;letter-spacing:-.01em;margin-top:26px}
+.light{background:var(--ivory);color:var(--ink)}
+section{position:relative}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:500;font-size:16px;border:1px solid transparent;cursor:pointer;transition:transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease, border-color .25s}
-.btn svg{width:18px;height:18px;transition:transform .25s}
-.btn:hover svg{transform:translateX(-4px)}
-.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,var(--gold-deep));color:var(--ink);box-shadow:0 12px 30px -12px rgba(201,164,92,.7)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 40px -14px rgba(201,164,92,.85)}
-.btn-ghost{border-color:rgba(236,230,218,.28);color:var(--on-ink)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2)}
-.btn-dark{background:var(--ink);color:var(--on-ink)}
-.btn-dark:hover{background:var(--ink-3);transform:translateY(-2px)}
+/* line reveal */
+.line{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.line-inner{display:block;will-change:transform}
+.js .reveal-lines .line-inner{transform:translateY(112%);transition:transform 1.3s var(--ease);transition-delay:var(--d,0s)}
+.reveal-lines.in .line-inner{transform:none}
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* grain */
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}100%{transform:translate(0,0)}}
+
+/* loader */
+.loader{display:none}
+.js .loader{display:flex;position:fixed;inset:0;z-index:200;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;gap:28px;clip-path:inset(0 0 0 0);transition:clip-path 1.3s var(--ease);animation:loaderFailsafe 0s 4s forwards}
+.loader.done{clip-path:inset(0 0 100% 0)}
+@keyframes loaderFailsafe{to{visibility:hidden}}
+.loader-mark{font-family:var(--display);font-size:120px;line-height:1;opacity:0;transform:translateY(20px);animation:lmIn 1.2s var(--ease) .1s forwards}
+@keyframes lmIn{to{opacity:1;transform:none}}
+.loader-name{font-family:var(--latin);font-style:italic;font-size:20px;letter-spacing:.3em;color:var(--muted-dark);text-transform:uppercase}
+.loader-bar{width:min(320px,70vw);height:1px;background:var(--line-dark);position:relative;overflow:hidden}
+.loader-bar::after{content:"";position:absolute;inset:0;background:var(--gold);transform-origin:right;transform:scaleX(var(--p,0))}
+.loader-count{font-family:var(--latin);font-size:15px;color:var(--gold);letter-spacing:.2em}
+
+/* cursor */
+.cursor{position:fixed;top:0;left:0;z-index:150;pointer-events:none;opacity:0;transition:opacity .3s}
+.has-cursor .cursor{opacity:1}
+.cursor i{display:block;width:40px;height:40px;margin:-20px 0 0 -20px;border:1px solid var(--gold);border-radius:50%;transition:transform .5s var(--ease),background .3s,border-color .3s}
+.cursor.hover i{transform:scale(1.9);background:rgba(200,169,106,.12);border-color:transparent}
+
+/* progress */
+.progress{position:fixed;top:0;right:0;left:0;height:2px;z-index:120;background:linear-gradient(90deg,var(--gold-d),var(--gold-l));transform-origin:right;transform:scaleX(0)}
 
 /* header */
-.header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s, box-shadow .35s, padding .35s;padding:22px 0}
-.header.scrolled{background:rgba(13,20,32,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(201,164,92,.18);padding:12px 0}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--on-ink)}
-.brand-mark{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:22px;color:var(--gold);font-weight:700}
-.brand-text b{display:block;font-family:var(--serif);font-size:21px;line-height:1.1;letter-spacing:.01em}
-.brand-text span{font-size:12px;letter-spacing:.2em;color:var(--on-ink-muted)}
-.nav-links{display:flex;gap:34px;list-style:none}
-.nav-links a{color:var(--on-ink);font-size:15px;opacity:.85;position:relative;padding:6px 0;transition:opacity .2s}
-.nav-links a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:1px;background:var(--gold);transition:width .3s}
-.nav-links a:hover{opacity:1}
-.nav-links a:hover::after{width:100%}
-.nav-cta{padding:11px 22px;font-size:15px}
-.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--on-ink)}
-.burger span{display:block;width:24px;height:1.5px;background:currentColor;margin:6px auto;transition:transform .3s, opacity .3s}
-.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
-.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.header{position:fixed;top:0;right:0;left:0;z-index:100;padding:26px 0;transition:transform .6s var(--ease),background .4s,padding .4s}
+.header.scrolled{background:rgba(10,10,11,.72);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);padding:14px 0;box-shadow:0 1px 0 var(--line-dark)}
+.header.hide{transform:translateY(-100%)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{width:46px;height:46px;border-radius:50%;border:1px solid rgba(200,169,106,.6);display:grid;place-items:center;font-family:var(--display);font-size:24px;color:var(--gold);transition:background .4s,color .4s}
+.brand:hover .brand-mark{background:var(--gold);color:var(--ink)}
+.brand b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;line-height:1.15;letter-spacing:.01em}
+.brand small{display:block;font-size:11.5px;letter-spacing:.28em;color:var(--muted-dark)}
+.nav-links{display:flex;gap:38px;list-style:none}
+.nav-links a{font-size:15px;position:relative;display:inline-block;overflow:hidden;height:1.7em;line-height:1.7}
+.nav-links a span{display:block;transition:transform .6s var(--ease)}
+.nav-links a span::after{content:attr(data-t);display:block;color:var(--gold)}
+.nav-links a:hover span{transform:translateY(-100%)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:18px 34px;border-radius:999px;font-size:15.5px;font-weight:400;letter-spacing:.02em;overflow:hidden;isolation:isolate;transition:color .5s var(--ease)}
+.btn svg{width:18px;height:18px;transition:transform .5s var(--ease)}
+.btn:hover svg{transform:translateX(-5px)}
+.btn-gold{background:linear-gradient(120deg,var(--gold-l),var(--gold) 50%,var(--gold-d));color:var(--ink)}
+.btn-gold::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--on-dark);transform:translateY(101%);border-radius:50% 50% 0 0;transition:transform .7s var(--ease),border-radius .7s var(--ease)}
+.btn-gold:hover::before{transform:none;border-radius:0}
+.btn-line{border:1px solid var(--line-dark);color:var(--on-dark)}
+.btn-line::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--gold);transform:translateY(101%);border-radius:50% 50% 0 0;transition:transform .7s var(--ease),border-radius .7s var(--ease)}
+.btn-line:hover{color:var(--ink);border-color:var(--gold)}
+.btn-line:hover::before{transform:none;border-radius:0}
+.light .btn-line{border-color:var(--line-light);color:var(--ink)}
+.magnetic{transition:transform .5s var(--ease),color .5s var(--ease)}
+.nav-cta{padding:13px 26px;font-size:14.5px}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line-dark);position:relative}
+.burger span{position:absolute;right:14px;left:14px;height:1px;background:var(--on-dark);transition:transform .5s var(--ease),top .5s var(--ease)}
+.burger span:nth-child(1){top:20px}.burger span:nth-child(2){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){top:23.5px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){top:23.5px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:95;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:100px var(--gutter) 40px;clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease);visibility:hidden}
+.menu.open{clip-path:inset(0);visibility:visible}
+.menu a.m-link{font-family:var(--display);font-size:clamp(40px,11vw,64px);line-height:1.25;display:flex;gap:16px;align-items:baseline;opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.menu a.m-link small{font-family:var(--latin);font-style:italic;font-size:16px;color:var(--gold)}
+.menu.open a.m-link{opacity:1;transform:none}
+.menu.open a.m-link:nth-child(2){transition-delay:.05s}.menu.open a.m-link:nth-child(3){transition-delay:.1s}.menu.open a.m-link:nth-child(4){transition-delay:.15s}.menu.open a.m-link:nth-child(5){transition-delay:.2s}.menu.open a.m-link:nth-child(6){transition-delay:.25s}
+.menu-foot{margin-top:48px;color:var(--muted-dark);font-size:15px}
 
 /* hero */
-.hero{position:relative;background:var(--ink);color:var(--on-ink);min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(900px 600px at 85% 10%, rgba(201,164,92,.16), transparent 60%),
-  radial-gradient(700px 500px at 0% 100%, rgba(60,90,140,.22), transparent 60%);z-index:-1}
-.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(236,230,218,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(236,230,218,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);z-index:-1}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
-.hero h1{font-size:clamp(42px,6.4vw,84px);font-weight:700;margin:22px 0 24px}
-.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--gold-2),var(--gold) 50%,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead{margin-bottom:38px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
-.hero-trust{display:flex;align-items:center;gap:18px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(236,230,218,.12);font-size:14px;color:var(--on-ink-muted)}
-.stars{color:var(--gold);letter-spacing:3px;font-size:16px}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:150px 0 48px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 70% at 20% 30%,rgba(200,169,106,.13),transparent 70%),radial-gradient(50% 60% at 95% 100%,rgba(143,115,64,.12),transparent 70%)}
+.hero-lines{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(6,1fr);padding-inline:var(--gutter);pointer-events:none}
+.hero-lines i{border-inline-start:1px solid rgba(236,229,216,.045)}
+.hero-meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.22em;color:var(--muted-dark)}
+.hero-meta .latin{font-size:18px;letter-spacing:.08em;color:var(--gold)}
+.hero-title{font-family:var(--display);font-size:clamp(76px,15.5vw,250px);line-height:.9;letter-spacing:-.015em;margin:5vh 0 4vh;position:relative;z-index:2}
+.hero-title .line:nth-child(2){padding-inline-start:12vw}
+.hero-title .line:nth-child(3){padding-inline-start:4vw}
+.js .hero .line-inner{transform:translateY(112%);transition:transform 1.6s var(--ease);transition-delay:var(--d,0s);animation:heroFailsafe 0s 4.5s forwards}
+.loaded .hero .line-inner{transform:none}
+@keyframes heroFailsafe{to{transform:none}}
+.js .hero .fade-up{opacity:0;transform:translateY(30px);transition:opacity 1.4s var(--ease),transform 1.4s var(--ease);transition-delay:var(--d,0s);animation:heroFade 0s 4.5s forwards}
+.loaded .hero .fade-up{opacity:1;transform:none}
+@keyframes heroFade{to{opacity:1;transform:none}}
+.hero-bottom{display:grid;grid-template-columns:1.1fr auto auto;gap:48px;align-items:end;border-top:1px solid var(--line-dark);padding-top:32px}
+.hero-lead{max-width:520px;font-size:clamp(16px,1.35vw,19px);color:#b9b2a5}
+.hero-lead b{color:var(--on-dark);font-weight:400}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.scroll-ind{display:flex;flex-direction:column;align-items:center;gap:12px;font-family:var(--latin);font-style:italic;font-size:14px;color:var(--muted-dark);letter-spacing:.1em}
+.scroll-ind i{width:1px;height:64px;background:var(--line-dark);position:relative;overflow:hidden}
+.scroll-ind i::after{content:"";position:absolute;top:0;left:0;width:1px;height:40%;background:var(--gold);animation:drip 2.2s var(--ease) infinite}
+@keyframes drip{0%{transform:translateY(-100%)}100%{transform:translateY(260%)}}
+.emblem{position:absolute;left:-6vw;top:50%;width:min(62vw,820px);aspect-ratio:1;transform:translateY(-50%);z-index:-1;pointer-events:none;opacity:.9}
+.emblem .ring{position:absolute;inset:0;animation:spin 60s linear infinite}
+.emblem .ring text{font-family:var(--latin);font-size:13.5px;letter-spacing:.42em;fill:rgba(200,169,106,.55);text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+.emblem .scales{position:absolute;inset:18%}
+.emblem .scales path,.emblem .scales circle,.emblem .scales line{fill:none;stroke:url(#eg);stroke-width:.7;stroke-linecap:round;stroke-linejoin:round}
+.js .emblem .scales .draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 3.2s var(--ease) .6s}
+.loaded .emblem .scales .draw{stroke-dashoffset:0}
+.emblem .scales .sway{transform-origin:200px 92px;animation:sway 9s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
 
-.consult{background:rgba(20,29,45,.72);border:1px solid rgba(201,164,92,.28);border-radius:24px;padding:34px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 40px 80px -40px rgba(0,0,0,.7);position:relative}
-.consult::before{content:"";position:absolute;inset:-1px;border-radius:24px;padding:1px;background:linear-gradient(160deg,rgba(226,196,138,.6),transparent 40%,transparent 70%,rgba(201,164,92,.35));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.consult h2{font-size:28px;margin:0 0 6px}
-.consult p.sub{color:var(--on-ink-muted);font-size:15px;margin-bottom:22px}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:13px;color:var(--on-ink-muted);margin-bottom:6px}
-.field input,.field select,.field textarea{width:100%;background:rgba(13,20,32,.6);border:1px solid rgba(236,230,218,.14);border-radius:12px;padding:13px 16px;color:var(--on-ink);transition:border-color .2s, box-shadow .2s}
-.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23c9a45c' stroke-width='1.5'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:16px center}
-.field select option{background:var(--ink-2)}
-.field input::placeholder,.field textarea::placeholder{color:#6f7787}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,164,92,.14)}
-.field input[aria-invalid="true"]{border-color:#d9776b}
-.consult .btn{width:100%;margin-top:6px}
-.fine{font-size:12px;color:var(--on-ink-muted);margin-top:14px;display:flex;align-items:center;gap:8px;justify-content:center}
-.fine svg{width:14px;height:14px;color:var(--gold)}
-.form-ok{display:none;text-align:center;padding:30px 6px}
-.form-ok .check{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:rgba(201,164,92,.14);color:var(--gold)}
-.form-ok h3{font-size:26px;margin-bottom:8px}
-.form-ok p{color:var(--on-ink-muted)}
-form.sent .form-body{display:none}
-form.sent .form-ok{display:block}
+/* marquee */
+.marquee{border-block:1px solid var(--line-dark);padding:30px 0;overflow:hidden;background:var(--bg)}
+.marquee-track{display:flex;width:max-content;direction:ltr;animation:mq 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-group{display:flex;align-items:center}
+.marquee-group span{font-family:var(--display);font-size:clamp(36px,5vw,72px);line-height:1;padding:0 36px;white-space:nowrap;direction:rtl;color:transparent;-webkit-text-stroke:1px rgba(236,229,216,.35);transition:color .4s,-webkit-text-stroke-color .4s}
+.marquee-group span:hover{color:var(--gold);-webkit-text-stroke-color:var(--gold)}
+.marquee-group em{color:var(--gold);font-style:normal;font-size:22px}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:1px solid rgba(236,230,218,.3);border-radius:20px}
-.scroll-cue::after{content:"";position:absolute;top:8px;left:50%;width:3px;height:8px;margin-left:-1.5px;border-radius:3px;background:var(--gold);animation:cue 1.8s infinite}
-@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+/* statement */
+.statement{padding:clamp(110px,16vw,220px) 0 clamp(90px,12vw,160px)}
+.statement-grid{display:grid;grid-template-columns:260px 1fr;gap:60px}
+.statement p.big{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.7vw,58px);line-height:1.32;letter-spacing:-.005em}
+.statement p.big .w{display:inline}
+.statement p.big .hl{color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line-dark)}
+.stat{padding:34px 28px 0 0;border-inline-start:1px solid var(--line-dark)}
+.stat:first-child{border-inline-start:0;padding-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(56px,6.5vw,104px);line-height:1;color:var(--gold-l);letter-spacing:-.01em}
+.stat span{display:block;margin-top:14px;font-size:14px;letter-spacing:.12em;color:var(--muted-dark)}
 
-/* stats strip */
-.stats{background:var(--ink-2);color:var(--on-ink);padding:0;border-top:1px solid rgba(201,164,92,.15)}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.stat{padding:44px 24px;text-align:center;border-inline-start:1px solid rgba(236,230,218,.08)}
-.stat:first-child{border-inline-start:0}
-.stat b{display:block;font-family:var(--serif);font-size:clamp(38px,4.4vw,56px);color:var(--gold-2);line-height:1;margin-bottom:10px;font-weight:500}
-.stat span{font-size:14px;color:var(--on-ink-muted);letter-spacing:.04em}
-
-/* practice areas */
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
-.areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.area{background:var(--paper);padding:42px 36px 38px;position:relative;transition:background .4s;overflow:hidden}
-.area::before{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-2));transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.area:hover{background:#fffdf8}
-.area:hover::before{transform:scaleX(1)}
-.area .num{position:absolute;top:30px;left:34px;font-family:var(--serif);font-size:15px;color:var(--gold-deep);opacity:.7}
-.icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:var(--ink);color:var(--gold);margin-bottom:26px;transition:transform .4s}
-.icon svg{width:28px;height:28px}
-.area:hover .icon{transform:rotate(-6deg) scale(1.05)}
-.area h3{font-size:25px;margin-bottom:10px}
-.area p{color:var(--muted);font-size:16px;margin-bottom:20px}
-.area a{font-size:15px;font-weight:500;color:var(--gold-deep);display:inline-flex;align-items:center;gap:8px}
-.area a svg{width:16px;height:16px;transition:transform .25s}
-.area a:hover svg{transform:translateX(-4px)}
+/* practice */
+.practice{padding:clamp(100px,13vw,180px) 0;border-radius:40px 40px 0 0;margin-top:-1px}
+.sec-head{display:grid;grid-template-columns:1fr minmax(0,420px);gap:60px;align-items:end;margin-bottom:clamp(56px,7vw,96px)}
+.sec-head p{color:var(--muted-light);font-size:17px}
+.on-dark .sec-head p{color:var(--muted-dark)}
+.p-list{list-style:none;border-top:1px solid var(--line-light)}
+.p-row{position:relative;border-bottom:1px solid var(--line-light);isolation:isolate}
+.p-row a{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr) 64px;gap:30px;align-items:center;padding:40px 10px;transition:color .6s var(--ease),padding .6s var(--ease)}
+.p-row::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:scaleY(0);transform-origin:bottom;transition:transform .7s var(--ease)}
+.p-row:hover::before{transform:scaleY(1)}
+.p-row:hover a{color:var(--ivory);padding-inline:40px}
+.p-num{font-family:var(--latin);font-style:italic;font-size:24px;color:var(--gold-d);transition:color .6s}
+.p-row:hover .p-num{color:var(--gold)}
+.p-title{font-family:var(--display);font-size:clamp(32px,3.6vw,56px);line-height:1.05}
+.p-desc{font-size:16px;color:var(--muted-light);transition:color .6s;max-width:460px}
+.p-row:hover .p-desc{color:#b9b2a5}
+.p-arrow{width:58px;height:58px;border-radius:50%;border:1px solid var(--line-light);display:grid;place-items:center;justify-self:end;transition:background .6s var(--ease),border-color .6s,transform .6s var(--ease)}
+.p-arrow svg{width:20px;height:20px}
+.p-row:hover .p-arrow{background:var(--gold);border-color:var(--gold);color:var(--ink);transform:rotate(-45deg)}
+.preview{position:fixed;top:0;left:0;z-index:80;pointer-events:none;width:280px;height:360px;margin:-180px 0 0 -140px}
+.preview-card{width:100%;height:100%;border-radius:200px 200px 18px 18px;background:radial-gradient(120% 80% at 50% 0%,rgba(234,211,160,.35),transparent 60%),linear-gradient(170deg,#1d1c1f,#0a0a0b);border:1px solid rgba(200,169,106,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transform:scale(.6) rotate(-6deg);opacity:0;transition:transform .7s var(--ease),opacity .4s;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);overflow:hidden}
+.preview.show .preview-card{transform:none;opacity:1}
+.pv-num{font-family:var(--latin);font-size:120px;line-height:1;font-style:italic}
+.pv-title{font-family:var(--display);font-size:26px;color:var(--on-dark)}
+.pv-rule{width:40px;height:1px;background:var(--gold)}
 
 /* about */
-.about{background:var(--paper-2)}
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
-.portrait{position:relative;aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,var(--ink-3),var(--ink));overflow:hidden;box-shadow:var(--shadow)}
-.portrait svg.art{position:absolute;inset:0;width:100%;height:100%}
-.portrait .tag{position:absolute;bottom:24px;right:24px;left:24px;background:rgba(247,244,238,.95);border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.portrait .tag b{font-family:var(--serif);font-size:21px;display:block;line-height:1.2}
-.portrait .tag span{font-size:13px;color:var(--muted)}
-.portrait .tag .seal{width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;flex:none}
-.portrait .tag .seal svg{width:24px;height:24px}
-.about-frame{position:relative}
-.about-frame::before{content:"";position:absolute;inset:-18px -18px 18px 18px;border:1px solid var(--gold);border-radius:28px;opacity:.5;z-index:0}
-.about-frame .portrait{z-index:1}
-.quote{font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);line-height:1.5;margin:28px 0;padding-inline-start:24px;border-inline-start:3px solid var(--gold);color:var(--ink)}
-.values{display:grid;grid-template-columns:1fr 1fr;gap:22px 32px;margin:36px 0 40px}
-.value{display:flex;gap:14px;align-items:flex-start}
-.value i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;margin-top:2px}
-.value i svg{width:14px;height:14px}
-.value b{display:block;font-size:17px;margin-bottom:2px}
-.value span{font-size:15px;color:var(--muted);line-height:1.55;display:block}
+.about{padding:clamp(110px,14vw,200px) 0}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(50px,8vw,130px);align-items:center}
+.arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden;background:#141416}
+.arch-inner{position:absolute;inset:-10% 0;display:grid;place-items:center;background:radial-gradient(70% 50% at 50% 30%,rgba(234,211,160,.28),transparent 70%),radial-gradient(60% 40% at 50% 100%,rgba(143,115,64,.35),transparent 70%),linear-gradient(180deg,#1b1a1d,#0c0c0d)}
+.arch-mono{font-family:var(--display);font-size:clamp(180px,22vw,340px);line-height:1}
+.arch::after{content:"";position:absolute;inset:16px;border-radius:999px 999px 10px 10px;border:1px solid rgba(200,169,106,.4);pointer-events:none}
+.arch-cap{position:absolute;bottom:34px;right:0;left:0;text-align:center;z-index:2}
+.arch-cap .latin{font-size:30px;color:var(--gold-l)}
+.arch-cap small{display:block;font-size:12px;letter-spacing:.3em;color:var(--muted-dark);margin-top:4px}
+.about-wrap{position:relative}
+.about-badge{position:absolute;top:8%;left:-40px;width:140px;height:140px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;text-align:center;z-index:3;animation:float 6s ease-in-out infinite}
+.about-badge b{display:block;font-family:var(--display);font-size:46px;line-height:1}
+.about-badge span{font-size:12px;letter-spacing:.12em}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.about-text p{color:#b9b2a5;font-size:17.5px;margin-top:22px;max-width:600px}
+.sign{margin-top:36px;display:flex;align-items:center;gap:22px}
+.sign .latin{font-size:44px;color:var(--gold);line-height:1}
+.sign small{display:block;color:var(--muted-dark);font-size:13px;letter-spacing:.12em}
+.values{display:grid;grid-template-columns:1fr 1fr;margin-top:54px;border-top:1px solid var(--line-dark)}
+.value{padding:28px 0 28px 24px;border-bottom:1px solid var(--line-dark)}
+.value:nth-child(even){padding-inline:24px 0;border-inline-start:1px solid var(--line-dark)}
+.value .latin{color:var(--gold);font-size:20px}
+.value b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;margin:6px 0 4px}
+.value span{color:var(--muted-dark);font-size:15px}
 
 /* process */
-.process{background:var(--ink);color:var(--on-ink);position:relative;overflow:hidden}
-.process::before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(201,164,92,.12),transparent 65%);top:-200px;left:-200px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px;position:relative;counter-reset:step}
-.steps::before{content:"";position:absolute;top:31px;right:32px;left:32px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,92,.5),transparent)}
-.step{position:relative}
-.step .dot{width:64px;height:64px;border-radius:50%;background:var(--ink-2);border:1px solid rgba(201,164,92,.45);display:grid;place-items:center;font-family:var(--serif);font-size:24px;color:var(--gold-2);margin-bottom:24px;position:relative;z-index:1;transition:background .3s,color .3s}
-.step:hover .dot{background:var(--gold);color:var(--ink)}
-.step h3{font-size:22px;margin-bottom:8px}
-.step p{color:var(--on-ink-muted);font-size:15.5px}
+.process{padding:clamp(100px,13vw,180px) 0}
+.process-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,110px);align-items:start}
+.process-head{position:sticky;top:130px}
+.process-head p{color:var(--muted-light);margin-top:28px;max-width:400px}
+.process-head .btn{margin-top:40px}
+.cards{display:grid;gap:26px}
+.card{position:sticky;top:calc(120px + var(--i) * 26px);background:var(--ivory);border:1px solid var(--line-light);border-radius:28px;padding:clamp(32px,4vw,56px);min-height:340px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 -20px 50px -30px rgba(20,19,18,.25);overflow:hidden}
+.card:nth-child(even){background:var(--ivory-2)}
+.card:last-child{background:var(--ink);color:var(--ivory)}
+.card:last-child p{color:#b9b2a5}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start}
+.card-num{font-family:var(--display);font-size:clamp(90px,10vw,150px);line-height:.8;color:transparent;-webkit-text-stroke:1px var(--gold-d)}
+.card .latin{color:var(--gold-d);font-size:18px}
+.card h3{font-family:var(--display);font-size:clamp(34px,3.4vw,52px);line-height:1.05;margin-bottom:12px}
+.card p{color:var(--muted-light);max-width:480px}
 
 /* testimonials */
-.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.testi{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;display:flex;flex-direction:column;transition:transform .35s, box-shadow .35s}
-.testi:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.testi .q{font-family:var(--serif);font-size:64px;line-height:.6;color:var(--gold);height:30px}
-.testi p{font-size:16.5px;margin:10px 0 26px;flex:1}
-.testi footer{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--line)}
-.avatar{width:44px;height:44px;border-radius:50%;background:var(--paper-2);display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:var(--gold-deep)}
-.testi footer b{display:block;font-size:15px}
-.testi footer span{font-size:13px;color:var(--muted)}
-.testi .stars{font-size:14px}
+.testi{padding:clamp(110px,14vw,200px) 0;overflow:hidden}
+.testi-mark{position:absolute;top:60px;left:var(--gutter);font-family:var(--display);font-size:clamp(260px,34vw,520px);line-height:.8;color:rgba(200,169,106,.07);pointer-events:none}
+.slides{display:grid;margin-top:clamp(50px,6vw,90px)}
+.t-slide{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease),visibility 1s}
+.t-slide.active{opacity:1;visibility:visible;transform:none}
+.t-slide blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(26px,3.3vw,50px);line-height:1.35;max-width:1150px}
+.t-meta{display:flex;align-items:center;gap:18px;margin-top:44px}
+.t-av{width:58px;height:58px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--display);font-size:24px;color:var(--gold)}
+.t-meta b{display:block;font-weight:400;font-size:17px}
+.t-meta span{font-size:13.5px;color:var(--muted-dark);letter-spacing:.06em}
+.stars{color:var(--gold);letter-spacing:4px;font-size:13px}
+.t-ctrl{display:flex;align-items:center;gap:28px;margin-top:64px}
+.t-btn{width:62px;height:62px;border-radius:50%;border:1px solid var(--line-dark);display:grid;place-items:center;transition:background .5s var(--ease),border-color .5s,color .5s}
+.t-btn:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.t-btn svg{width:20px;height:20px}
+.t-count{font-family:var(--latin);font-style:italic;font-size:20px;color:var(--muted-dark)}
+.t-count b{color:var(--gold);font-weight:400}
+.t-bar{flex:1;max-width:300px;height:1px;background:var(--line-dark);position:relative;overflow:hidden}
+.t-bar i{position:absolute;inset:0;background:var(--gold);transform-origin:right;transform:scaleX(0)}
+.t-bar.run i{animation:tb 8s linear forwards}
+.slides:hover~.t-ctrl .t-bar.run i,.t-ctrl:hover .t-bar.run i{animation-play-state:paused}
+@keyframes tb{to{transform:scaleX(1)}}
 
 /* faq */
-.faq{background:var(--paper-2)}
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
-.faq-list details{border-bottom:1px solid var(--line);padding:6px 0}
-.faq-list details:first-child{border-top:1px solid var(--line)}
-.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:19px;font-weight:500;font-family:var(--serif)}
+.faq{padding:clamp(100px,13vw,180px) 0}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,110px);align-items:start}
+.faq-list{border-top:1px solid var(--line-light)}
+.faq-list details{border-bottom:1px solid var(--line-light)}
+.faq-list summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:60px 1fr 44px;align-items:center;gap:10px;padding:30px 0;font-family:var(--serif);font-size:clamp(19px,1.7vw,24px);font-weight:400;transition:color .4s}
 .faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary .plus{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);position:relative;transition:background .3s,border-color .3s,transform .3s}
-.faq-list summary .plus::before,.faq-list summary .plus::after{content:"";position:absolute;top:50%;left:50%;width:12px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%);transition:transform .3s}
-.faq-list summary .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
-.faq-list details[open] summary .plus{background:var(--ink);border-color:var(--ink)}
-.faq-list details[open] summary .plus::before,.faq-list details[open] summary .plus::after{background:var(--gold)}
-.faq-list details[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0)}
-.faq-list details p{color:var(--muted);padding:0 0 24px;max-width:640px}
+.faq-list summary:hover{color:var(--gold-d)}
+.faq-list summary .latin{color:var(--gold-d);font-size:19px}
+.faq-list .pm{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-light);position:relative;transition:background .5s var(--ease),transform .5s var(--ease)}
+.faq-list .pm::before,.faq-list .pm::after{content:"";position:absolute;top:50%;left:50%;width:14px;height:1px;background:currentColor;transform:translate(-50%,-50%)}
+.faq-list .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .5s var(--ease)}
+.faq-list details[open] .pm{background:var(--ink);color:var(--gold);transform:rotate(180deg)}
+.faq-list details[open] .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.faq-list details p{padding:0 70px 32px 54px;color:var(--muted-light);max-width:720px;animation:fadeIn .7s var(--ease)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-8px)}}
 
 /* contact */
-.contact{background:var(--ink);color:var(--on-ink);position:relative;overflow:hidden}
-.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 500px at 100% 0%,rgba(201,164,92,.14),transparent 60%)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;position:relative}
-.contact-items{display:grid;gap:16px;margin-top:40px}
-.c-item{display:flex;align-items:center;gap:18px;padding:20px 22px;border:1px solid rgba(236,230,218,.1);border-radius:16px;transition:border-color .3s, background .3s}
-a.c-item:hover{border-color:rgba(201,164,92,.5);background:rgba(201,164,92,.05)}
-.c-item i{flex:none;width:48px;height:48px;border-radius:12px;background:rgba(201,164,92,.12);color:var(--gold);display:grid;place-items:center}
-.c-item i svg{width:22px;height:22px}
-.c-item small{display:block;font-size:13px;color:var(--on-ink-muted)}
-.c-item b{font-weight:500;font-size:17px}
-.contact .consult{background:var(--ink-2)}
+.contact{padding:clamp(110px,14vw,200px) 0 clamp(80px,10vw,140px);border-radius:40px 40px 0 0;margin-top:-40px;background:var(--bg);overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 80% 0%,rgba(200,169,106,.12),transparent 70%);pointer-events:none}
+.contact-title{font-family:var(--display);font-size:clamp(84px,17vw,280px);line-height:.88;letter-spacing:-.02em;margin:30px 0 clamp(60px,8vw,110px)}
+.contact-title .line:nth-child(2){padding-inline-start:14vw}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(50px,8vw,130px);position:relative}
+.c-list{display:grid;gap:0;border-top:1px solid var(--line-dark)}
+.c-item{display:block;padding:26px 0;border-bottom:1px solid var(--line-dark)}
+.c-item small{display:block;font-size:12.5px;letter-spacing:.22em;color:var(--muted-dark);margin-bottom:6px}
+.c-item b{font-family:var(--display);font-weight:400;font-size:clamp(26px,2.6vw,38px);line-height:1.2;transition:color .4s}
+a.c-item:hover b{color:var(--gold)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px 34px}
+.form .full{grid-column:1/-1}
+.f{position:relative;padding-top:22px}
+.f input,.f textarea,.f select{width:100%;border-bottom:1px solid rgba(236,229,216,.22);padding:12px 0 14px;font-size:18px;font-weight:300;outline:none;border-radius:0;transition:border-color .4s;resize:vertical}
+.f select{appearance:none;cursor:pointer}
+.f select option{background:var(--bg-2)}
+.f label{position:absolute;right:0;top:34px;font-size:17px;color:var(--muted-dark);pointer-events:none;transform-origin:right;transition:transform .5s var(--ease),color .4s,top .5s var(--ease)}
+.f input:focus,.f textarea:focus,.f select:focus{border-color:var(--gold)}
+.f input:focus+label,.f input:not(:placeholder-shown)+label,.f textarea:focus+label,.f textarea:not(:placeholder-shown)+label,.f.static label{top:0;transform:scale(.78);color:var(--gold)}
+.f::after{content:"";position:absolute;bottom:0;right:0;left:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .8s var(--ease)}
+.f:focus-within::after{transform:scaleX(1)}
+.f input[aria-invalid="true"]{border-color:#d98074}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding-top:12px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:10px 18px;border:1px solid var(--line-dark);border-radius:999px;font-size:14.5px;transition:background .4s,color .4s,border-color .4s}
+.chips label:hover span{border-color:var(--gold)}
+.chips input:checked+span{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.chips input:focus-visible+span{outline:1px solid var(--gold);outline-offset:3px}
+.chips-label{font-size:12.5px;letter-spacing:.22em;color:var(--muted-dark);padding-top:26px}
+.form-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:30px}
+.form-foot small{color:var(--muted-dark);font-size:13px;display:flex;gap:8px;align-items:center}
+.form-ok{display:none;padding:40px 0}
+.form-ok h3{font-family:var(--display);font-size:54px;line-height:1.1}
+.form-ok p{color:var(--muted-dark);margin-top:10px}
+.form.sent>*{display:none}
+.form.sent .form-ok{display:block;grid-column:1/-1}
 
 /* footer */
-.footer{background:#090e17;color:var(--on-ink-muted);padding:56px 0 30px;font-size:14px}
-.footer-top{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-bottom:32px;border-bottom:1px solid rgba(236,230,218,.08)}
-.footer-links{display:flex;gap:26px;flex-wrap:wrap;list-style:none}
-.footer-links a:hover{color:var(--gold-2)}
-.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:13px}
+.footer{padding:70px 0 34px;background:var(--bg);border-top:1px solid var(--line-dark);overflow:hidden}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap}
+.f-links{display:flex;gap:34px;flex-wrap:wrap;list-style:none;font-size:15px}
+.f-links a{transition:color .3s}
+.f-links a:hover{color:var(--gold)}
+.wordmark{font-family:var(--display);font-size:clamp(90px,23vw,400px);line-height:.85;text-align:center;margin:60px 0 20px;letter-spacing:-.02em;overflow:hidden;padding-bottom:.06em}
+.wordmark span{display:inline-block}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted-dark);border-top:1px solid var(--line-dark);padding-top:26px}
 
-/* floating whatsapp */
-.wa{position:fixed;bottom:22px;left:22px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.6);transition:transform .25s}
-.wa:hover{transform:scale(1.08)}
-.wa svg{width:30px;height:30px}
-.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.4s infinite}
-@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1)}
-.reveal.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
-.hero .rise{opacity:0;transform:translateY(24px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
-.hero .rise:nth-child(2){animation-delay:.1s}.hero .rise:nth-child(3){animation-delay:.2s}.hero .rise:nth-child(4){animation-delay:.3s}.hero .rise:nth-child(5){animation-delay:.4s}
-@keyframes rise{to{opacity:1;transform:none}}
-.consult.rise{animation-delay:.35s}
+/* whatsapp */
+.wa{position:fixed;bottom:24px;left:24px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;box-shadow:0 18px 40px -14px rgba(200,169,106,.7);transition:transform .5s var(--ease)}
+.wa:hover{transform:scale(1.1) rotate(-8deg)}
+.wa svg{width:28px;height:28px}
+.wa::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(200,169,106,.5);animation:ping 2.6s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.45);opacity:0}}
 
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .reveal,.hero .rise{opacity:1;transform:none}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .reveal,.js .reveal-lines .line-inner,.js .hero .line-inner,.js .hero .fade-up{opacity:1;transform:none}
+  .js .emblem .scales .draw{stroke-dashoffset:0}
+  .grain{display:none}
 }
-
-/* responsive */
-@media (max-width:1024px){
-  .hero-grid,.about-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:56px}
-  .areas-grid{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:repeat(2,1fr);row-gap:48px}
-  .steps::before{display:none}
-  .testi-grid{grid-template-columns:1fr 1fr}
-  .about-frame{max-width:480px}
+@media (max-width:1100px){
+  .hero-bottom{grid-template-columns:1fr;gap:28px}
+  .scroll-ind{display:none}
+  .statement-grid,.sec-head,.about-grid,.process-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .process-head{position:static}
+  .about-wrap{max-width:460px}
+  .about-badge{left:-14px;width:118px;height:118px}
+  .about-badge b{font-size:38px}
 }
-@media (max-width:860px){
+@media (max-width:900px){
   .nav-links,.nav-cta{display:none}
   .burger{display:block}
-  .nav-links.open{display:flex;position:fixed;top:0;right:0;left:0;bottom:0;flex-direction:column;justify-content:center;align-items:center;gap:30px;background:rgba(13,20,32,.98);z-index:-1}
-  .nav-links.open a{font-size:26px;font-family:var(--serif)}
-  .stats-grid{grid-template-columns:1fr 1fr}
-  .stat:nth-child(3){border-inline-start:0}
-  .stat:nth-child(n+3){border-top:1px solid rgba(236,230,218,.08)}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:28px 0 28px 20px}
+  .stat:nth-child(odd){border-inline-start:0}
+  .stat:nth-child(even){padding-right:20px}
+  .stat:nth-child(n+3){border-top:1px solid var(--line-dark)}
+  .p-row a{grid-template-columns:50px 1fr 50px;gap:6px 16px;padding:30px 0}
+  .p-desc{grid-column:2/3;grid-row:2}
+  .p-arrow{grid-row:1/3;grid-column:3;width:46px;height:46px}
+  .p-row:hover a{padding-inline:16px}
+  .emblem{width:110vw;left:-30vw;opacity:.45}
+  .preview,.cursor{display:none}
 }
 @media (max-width:640px){
   body{font-size:16px}
-  .areas-grid,.testi-grid,.values{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
-  .consult{padding:26px 20px}
   .hero{padding-top:120px}
-  .hero-actions .btn{flex:1 1 100%}
-  .area{padding:34px 24px}
-  .scroll-cue{display:none}
-  .about-frame::before{inset:-10px -10px 10px 10px}
+  .hero-meta .latin{display:none}
+  .hero-title .line:nth-child(2){padding-inline-start:8vw}
+  .hero-ctas .btn{flex:1 1 100%}
+  .values{grid-template-columns:1fr}
+  .value,.value:nth-child(even){padding-inline:0;border-inline-start:0}
+  .form{grid-template-columns:1fr}
+  .faq-list summary{grid-template-columns:40px 1fr 40px}
+  .faq-list details p{padding:0 0 28px}
+  .card{min-height:300px}
+  .practice,.contact{border-radius:26px 26px 0 0}
+  .t-ctrl{gap:16px}
+  .wa{bottom:16px;left:16px;width:54px;height:54px}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">דלגו לתוכן</a>
 
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark gold-text">א</div>
+  <div class="loader-name">Ehab Khairallah</div>
+  <div class="loader-bar"></div>
+  <div class="loader-count" id="loaderCount">000</div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><i></i></div>
+<div class="preview" id="preview" aria-hidden="true"><div class="preview-card"><span class="pv-num gold-text">I</span><span class="pv-rule"></span><span class="pv-title">מקרקעין</span></div></div>
+
 <header class="header" id="header">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="איהאב חיראללה – דף הבית">
+    <a href="#top" class="brand" aria-label="איהאב חיראללה – לראש העמוד">
       <span class="brand-mark">א</span>
-      <span class="brand-text"><b>איהאב חיראללה</b><span>משרד עורכי דין</span></span>
+      <span><b>איהאב חיראללה</b><small>משרד עורכי דין</small></span>
     </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#areas">תחומי עיסוק</a></li>
-      <li><a href="#about">אודות</a></li>
-      <li><a href="#process">איך זה עובד</a></li>
-      <li><a href="#reviews">לקוחות ממליצים</a></li>
-      <li><a href="#faq">שאלות נפוצות</a></li>
+    <ul class="nav-links">
+      <li><a href="#practice"><span data-t="תחומי עיסוק">תחומי עיסוק</span></a></li>
+      <li><a href="#about"><span data-t="המייסד">המייסד</span></a></li>
+      <li><a href="#process"><span data-t="הדרך שלנו">הדרך שלנו</span></a></li>
+      <li><a href="#reviews"><span data-t="לקוחות">לקוחות</span></a></li>
+      <li><a href="#faq"><span data-t="שאלות">שאלות</span></a></li>
     </ul>
-    <a href="#contact" class="btn btn-gold nav-cta">לייעוץ ראשוני</a>
-    <button class="burger" id="burger" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    <a href="#contact" class="btn btn-gold nav-cta magnetic">קביעת פגישה</a>
+    <button class="burger" id="burger" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </div>
 </header>
 
+<nav class="menu" id="menu" aria-label="תפריט ראשי">
+  <a class="m-link" href="#practice"><small>I</small>תחומי עיסוק</a>
+  <a class="m-link" href="#about"><small>II</small>המייסד</a>
+  <a class="m-link" href="#process"><small>III</small>הדרך שלנו</a>
+  <a class="m-link" href="#reviews"><small>IV</small>לקוחות</a>
+  <a class="m-link" href="#contact"><small>V</small>צרו קשר</a>
+  <div class="menu-foot">050-000-0000 · office@example.com</div>
+</nav>
+
 <main id="main">
+
 <!-- HERO -->
-<section class="hero on-ink" id="top">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow rise">משרד בוטיק · ליווי אישי מא׳ ועד ת׳</span>
-      <h1 class="rise">כשהזכויות שלכם על הכף,<br>אתם צריכים <em>מישהו שנלחם</em>.</h1>
-      <p class="lead rise">עו״ד איהאב והצוות מלווים לקוחות פרטיים ועסקים ברגעים המשפטיים החשובים ביותר – באסטרטגיה ברורה, בזמינות מלאה ובנחישות שמביאה תוצאות.</p>
-      <div class="hero-actions rise">
-        <a href="#contact" class="btn btn-gold">קבעו פגישת ייעוץ
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
-        <a href="tel:+972500000000" class="btn btn-ghost">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-          050-000-0000</a>
+<section class="hero" id="top">
+  <div class="hero-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="emblem" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 400 400">
+      <defs><path id="circ" d="M200,200 m-185,0 a185,185 0 1,1 370,0 a185,185 0 1,1 -370,0"/></defs>
+      <circle cx="200" cy="200" r="198" fill="none" stroke="rgba(200,169,106,.18)"/>
+      <circle cx="200" cy="200" r="170" fill="none" stroke="rgba(200,169,106,.12)"/>
+      <text><textPath href="#circ">Ehab Khairallah · Attorneys at Law · Est. 2008 · Justice · Integrity · Resolve ·</textPath></text>
+    </svg>
+    <svg class="scales" viewBox="0 0 400 400">
+      <defs><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ead3a0"/><stop offset="1" stop-color="#8f7340"/></linearGradient></defs>
+      <path class="draw" pathLength="1" d="M200 80 V330 M140 330 H260 M160 345 H240"/>
+      <circle class="draw" pathLength="1" cx="200" cy="74" r="8"/>
+      <g class="sway">
+        <path class="draw" pathLength="1" d="M95 112 L305 72"/>
+        <path class="draw" pathLength="1" d="M95 112 L55 210 M95 112 L135 210 M55 210 A40 16 0 0 0 135 210 Z"/>
+        <path class="draw" pathLength="1" d="M305 72 L265 170 M305 72 L345 170 M265 170 A40 16 0 0 0 345 170 Z"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="wrap hero-meta">
+    <span class="fade-up" style="--d:.2s">משרד עורכי דין — מאז 2008</span>
+    <span class="latin fade-up" style="--d:.3s">Attorneys at Law</span>
+  </div>
+
+  <div class="wrap">
+    <h1 class="hero-title" aria-label="עומדים לצידכם עד הסוף">
+      <span class="line" aria-hidden="true"><span class="line-inner" style="--d:.15s">עומדים</span></span>
+      <span class="line" aria-hidden="true"><span class="line-inner gold-text" style="--d:.27s">לצידכם</span></span>
+      <span class="line" aria-hidden="true"><span class="line-inner" style="--d:.39s">עד הסוף.</span></span>
+    </h1>
+
+    <div class="hero-bottom fade-up" style="--d:.7s">
+      <p class="hero-lead"><b>משרד בוטיק בהובלת עו״ד איהאב חיראללה.</b> אסטרטגיה משפטית חדה, ליווי אישי ונחישות שלא מתפשרת – לרגעים שבהם אין מקום לטעויות.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-gold magnetic">לפגישת ייעוץ
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <a href="tel:+972500000000" class="btn btn-line magnetic" dir="ltr">050-000-0000</a>
       </div>
-      <div class="hero-trust rise">
-        <span class="stars" aria-hidden="true">★★★★★</span>
-        <span>מעל 500 לקוחות מרוצים · דירוג 4.9 בגוגל</span>
-      </div>
+      <div class="scroll-ind" aria-hidden="true"><i></i>scroll</div>
     </div>
-
-    <form class="consult rise" id="heroForm" novalidate aria-labelledby="heroFormTitle">
-      <div class="form-body">
-        <h2 id="heroFormTitle">שיחת ייעוץ ללא התחייבות</h2>
-        <p class="sub">השאירו פרטים – נחזור אליכם עוד היום.</p>
-        <div class="field"><label for="h-name">שם מלא</label><input id="h-name" name="name" autocomplete="name" placeholder="איך לפנות אליכם?" required></div>
-        <div class="field"><label for="h-phone">טלפון</label><input id="h-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000" required></div>
-        <div class="field"><label for="h-topic">נושא הפנייה</label>
-          <select id="h-topic" name="topic">
-            <option>מקרקעין ונדל״ן</option><option>דיני משפחה וירושה</option><option>משפט פלילי</option><option>דיני עבודה</option><option>משפט מסחרי וחוזים</option><option>נזיקין ותאונות</option><option>אחר</option>
-          </select></div>
-        <button type="submit" class="btn btn-gold">שלחו ונחזור אליכם</button>
-        <p class="fine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>הפרטים מוגנים בחיסיון עו״ד–לקוח</p>
-      </div>
-      <div class="form-ok" role="status" aria-live="polite">
-        <div class="check"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
-        <h3>תודה, קיבלנו!</h3>
-        <p>עורך דין מהצוות יחזור אליכם בהקדם.</p>
-      </div>
-    </form>
-  </div>
-  <span class="scroll-cue" aria-hidden="true"></span>
-</section>
-
-<!-- STATS -->
-<section class="stats" aria-label="המשרד במספרים">
-  <div class="wrap stats-grid">
-    <div class="stat"><b data-count="18">0</b><span>שנות ניסיון</span></div>
-    <div class="stat"><b data-count="1200" data-suffix="+">0</b><span>תיקים שטופלו</span></div>
-    <div class="stat"><b data-count="94" data-suffix="%">0</b><span>שיעור הצלחה</span></div>
-    <div class="stat"><b data-count="24" data-suffix="/7">0</b><span>זמינות בשעת חירום</span></div>
   </div>
 </section>
 
-<!-- AREAS -->
-<section id="areas">
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-group"><span>מקרקעין ונדל״ן</span><em>✦</em><span>דיני משפחה</span><em>✦</em><span>משפט פלילי</span><em>✦</em><span>דיני עבודה</span><em>✦</em><span>משפט מסחרי</span><em>✦</em><span>נזיקין</span><em>✦</em><span>ירושות וצוואות</span><em>✦</em></div>
+    <div class="marquee-group"><span>מקרקעין ונדל״ן</span><em>✦</em><span>דיני משפחה</span><em>✦</em><span>משפט פלילי</span><em>✦</em><span>דיני עבודה</span><em>✦</em><span>משפט מסחרי</span><em>✦</em><span>נזיקין</span><em>✦</em><span>ירושות וצוואות</span><em>✦</em></div>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement" aria-labelledby="st-title">
+  <div class="wrap">
+    <div class="statement-grid">
+      <div class="eyebrow reveal" id="st-title"><span class="idx">(01)</span>הפילוסופיה שלנו</div>
+      <p class="big" id="statementText">כל לקוח ראוי לייצוג ברמה של המשרדים הגדולים – עם היחס האישי, הזמינות והלב של משרד בוטיק. אצלנו כל תיק מקבל <span class="hl">אסטרטגיה,</span> לא תבנית. ואנחנו לא עוצרים עד שמגיעים <span class="hl">לתוצאה.</span></p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><b data-count="18">18</b><span>שנות ניסיון</span></div>
+      <div class="stat reveal" style="--d:.1s"><b data-count="1200" data-suffix="+">1,200+</b><span>תיקים שטופלו</span></div>
+      <div class="stat reveal" style="--d:.2s"><b data-count="94" data-suffix="%">94%</b><span>שיעור הצלחה</span></div>
+      <div class="stat reveal" style="--d:.3s"><b data-count="24" data-suffix="/7">24/7</b><span>זמינות בשעת חירום</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section class="practice light" id="practice" aria-labelledby="pr-title">
   <div class="wrap">
     <div class="sec-head">
-      <div class="reveal">
-        <span class="eyebrow">תחומי עיסוק</span>
-        <h2>מומחיות עמוקה,<br>היכן שזה הכי חשוב לכם</h2>
+      <div>
+        <div class="eyebrow reveal"><span class="idx">(02)</span>תחומי עיסוק</div>
+        <h2 class="h2 reveal-lines" id="pr-title"><span class="line"><span class="line-inner">שישה תחומים.</span></span><span class="line"><span class="line-inner" style="--d:.1s">מחויבות אחת.</span></span></h2>
       </div>
-      <p class="lead reveal d1">כל תיק מקבל טיפול אישי של עורך דין בכיר – בלי להעביר אתכם מיד ליד, ועם תוכנית פעולה ברורה מהיום הראשון.</p>
+      <p class="reveal" style="--d:.2s">כל תיק מטופל אישית על ידי עורך דין בכיר – עם תוכנית פעולה ברורה מהיום הראשון, ועדכון שוטף בכל שלב.</p>
     </div>
-    <div class="areas-grid">
-      <article class="area reveal"><span class="num">01</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
-        <h3>מקרקעין ונדל״ן</h3><p>עסקאות מכר ורכישה, ליווי קבלני, תמ״א ופינוי־בינוי, בדיקות נאותות וסכסוכי שכנים.</p>
-        <a href="#contact">לייעוץ בנושא <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></article>
-      <article class="area reveal d1"><span class="num">02</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.3c.8-.2 1.6-.3 2.5-.3 2.5 0 4 1.8 4 4.5"/></svg></div>
-        <h3>דיני משפחה וירושה</h3><p>גירושין, משמורת ומזונות, הסכמי ממון, צוואות, ייפוי כוח מתמשך וצווי ירושה.</p>
-        <a href="#contact">לייעוץ בנושא <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></article>
-      <article class="area reveal d2"><span class="num">03</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <h3>משפט פלילי</h3><p>ייצוג בחקירות ובמעצרים, ניהול הליכים פליליים, שימועים, עבירות תעבורה ומחיקת רישום.</p>
-        <a href="#contact">לייעוץ בנושא <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></article>
-      <article class="area reveal"><span class="num">04</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
-        <h3>דיני עבודה</h3><p>פיטורים שלא כדין, זכויות סוציאליות, הסכמי העסקה, הטרדה במקום העבודה ושימועים.</p>
-        <a href="#contact">לייעוץ בנושא <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></article>
-      <article class="area reveal d1"><span class="num">05</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
-        <h3>משפט מסחרי וחוזים</h3><p>ניסוח ובדיקת חוזים, הקמת חברות, הסכמי מייסדים, גבייה וליטיגציה מסחרית.</p>
-        <a href="#contact">לייעוץ בנושא <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></article>
-      <article class="area reveal d2"><span class="num">06</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0L5 7zM19 7l-3 7a3 3 0 0 0 6 0l-3-7zM8 21h8"/></svg></div>
-        <h3>נזיקין ותאונות</h3><p>תאונות דרכים ועבודה, רשלנות רפואית ותביעות ביטוח – ללא שכר טרחה עד לזכייה.</p>
-        <a href="#contact">לייעוץ בנושא <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></article>
-    </div>
+    <ul class="p-list">
+      <li class="p-row reveal" data-num="I" data-title="מקרקעין ונדל״ן"><a href="#contact"><span class="p-num">I.</span><h3 class="p-title">מקרקעין ונדל״ן</h3><p class="p-desc">עסקאות מכר ורכישה, ליווי קבלני, תמ״א ופינוי־בינוי, בדיקות נאותות וסכסוכי שכנים.</p><span class="p-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></li>
+      <li class="p-row reveal" data-num="II" data-title="דיני משפחה"><a href="#contact"><span class="p-num">II.</span><h3 class="p-title">דיני משפחה וירושה</h3><p class="p-desc">גירושין, משמורת ומזונות, הסכמי ממון, צוואות, ייפוי כוח מתמשך וצווי ירושה.</p><span class="p-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></li>
+      <li class="p-row reveal" data-num="III" data-title="משפט פלילי"><a href="#contact"><span class="p-num">III.</span><h3 class="p-title">משפט פלילי</h3><p class="p-desc">ייצוג בחקירות ובמעצרים, ניהול הליכים פליליים, שימועים, עבירות תעבורה ומחיקת רישום.</p><span class="p-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></li>
+      <li class="p-row reveal" data-num="IV" data-title="דיני עבודה"><a href="#contact"><span class="p-num">IV.</span><h3 class="p-title">דיני עבודה</h3><p class="p-desc">פיטורים שלא כדין, זכויות סוציאליות, הסכמי העסקה, הטרדה במקום העבודה ושימועים.</p><span class="p-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></li>
+      <li class="p-row reveal" data-num="V" data-title="משפט מסחרי"><a href="#contact"><span class="p-num">V.</span><h3 class="p-title">משפט מסחרי וחוזים</h3><p class="p-desc">ניסוח ובדיקת חוזים, הקמת חברות, הסכמי מייסדים, גבייה וליטיגציה מסחרית.</p><span class="p-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></li>
+      <li class="p-row reveal" data-num="VI" data-title="נזיקין ותאונות"><a href="#contact"><span class="p-num">VI.</span><h3 class="p-title">נזיקין ותאונות</h3><p class="p-desc">תאונות דרכים ועבודה, רשלנות רפואית ותביעות ביטוח – ללא שכר טרחה עד לזכייה.</p><span class="p-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></li>
+    </ul>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="about" id="about">
+<section class="about" id="about" aria-labelledby="ab-title">
   <div class="wrap about-grid">
-    <div class="about-frame reveal">
-      <div class="portrait">
-        <svg class="art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-          <defs>
-            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2c48a"/><stop offset="1" stop-color="#9c7a36"/></linearGradient>
-          </defs>
-          <g fill="none" stroke="url(#g1)" stroke-width="1.4" opacity=".9">
-            <circle cx="200" cy="190" r="150" opacity=".18"/>
-            <circle cx="200" cy="190" r="110" opacity=".28"/>
-            <path d="M200 70v230M130 300h140M200 95l-95 30M200 95l95 30"/>
-            <path d="M105 125l-38 80h76zM295 125l-38 80h76z"/>
-            <path d="M67 205a38 16 0 0 0 76 0M257 205a38 16 0 0 0 76 0"/>
-            <circle cx="200" cy="92" r="9"/>
-          </g>
-          <text x="200" y="395" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-size="26" fill="#c9a45c" opacity=".55" letter-spacing="6">IUSTITIA</text>
-        </svg>
-        <div class="tag">
-          <div><b>עו״ד איהאב</b><span>מייסד ושותף מנהל</span></div>
-          <div class="seal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></div>
-        </div>
+    <div class="about-wrap reveal">
+      <div class="about-badge"><div><b>18</b><span>שנות ניסיון</span></div></div>
+      <!-- להחלפה בתמונה: שימו <img> בתוך arch-inner במקום האות -->
+      <div class="arch">
+        <div class="arch-inner"><span class="arch-mono gold-text">א</span></div>
+        <div class="arch-cap"><span class="latin">Ehab Khairallah</span><small>FOUNDER · MANAGING PARTNER</small></div>
       </div>
     </div>
-    <div>
-      <span class="eyebrow reveal">אודות המשרד</span>
-      <h2 class="reveal d1">משרד עם לב,<br>ועורך דין עם עמוד שדרה</h2>
-      <p class="lead reveal d2">משרד איהאב ושות׳ נוסד מתוך אמונה פשוטה: כל לקוח ראוי לייצוג ברמה של המשרדים הגדולים – עם היחס האישי של משרד בוטיק. אנחנו מכירים כל תיק לעומק, עונים לכל שיחה ולא מוותרים עד שמגיעים לתוצאה הנכונה.</p>
-      <blockquote class="quote reveal d2">״המטרה שלי היא שתצאו מהפגישה הראשונה עם תחושת ביטחון – ועם תוכנית.״</blockquote>
+    <div class="about-text">
+      <div class="eyebrow reveal"><span class="idx">(03)</span>המייסד</div>
+      <h2 class="h2 reveal-lines" id="ab-title"><span class="line"><span class="line-inner">משפט הוא מקצוע.</span></span><span class="line"><span class="line-inner gold-text" style="--d:.1s">ייצוג הוא שליחות.</span></span></h2>
+      <p class="reveal">עו״ד איהאב חיראללה ייסד את המשרד מתוך אמונה פשוטה: אנשים מגיעים לעורך דין ברגעים הקשים ביותר בחייהם – והם ראויים למישהו שמכיר את התיק שלהם לעומק, עונה לטלפון ונלחם עבורם.</p>
+      <p class="reveal" style="--d:.1s">כבר קרוב לשני עשורים הוא מלווה לקוחות פרטיים, משפחות ועסקים, בבתי המשפט ומחוצה להם – בעברית, בערבית ובאנגלית.</p>
+      <div class="sign reveal" style="--d:.15s"><span class="latin">E. Khairallah</span><div><small>עו״ד איהאב חיראללה</small><small>מייסד ושותף מנהל</small></div></div>
       <div class="values">
-        <div class="value reveal"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></i><div><b>שקיפות מלאה</b><span>שכר טרחה ברור מראש, בלי הפתעות.</span></div></div>
-        <div class="value reveal d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></i><div><b>זמינות אמיתית</b><span>מענה אישי בטלפון ובוואטסאפ.</span></div></div>
-        <div class="value reveal d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></i><div><b>אסטרטגיה מנצחת</b><span>חשיבה כמה צעדים קדימה בכל תיק.</span></div></div>
-        <div class="value reveal d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></i><div><b>עברית · ערבית · אנגלית</b><span>שירות בשפה שנוחה לכם.</span></div></div>
+        <div class="value reveal"><span class="latin">i.</span><b>שקיפות מלאה</b><span>שכר טרחה ברור מראש, בלי הפתעות.</span></div>
+        <div class="value reveal" style="--d:.08s"><span class="latin">ii.</span><b>זמינות אמיתית</b><span>מענה אישי בטלפון ובוואטסאפ.</span></div>
+        <div class="value reveal" style="--d:.16s"><span class="latin">iii.</span><b>אסטרטגיה מנצחת</b><span>חושבים כמה צעדים קדימה, בכל תיק.</span></div>
+        <div class="value reveal" style="--d:.24s"><span class="latin">iv.</span><b>שלוש שפות</b><span>עברית · ערבית · אנגלית.</span></div>
       </div>
-      <a href="#contact" class="btn btn-dark reveal">דברו איתנו
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
     </div>
   </div>
 </section>
 
 <!-- PROCESS -->
-<section class="process on-ink" id="process">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">איך זה עובד</span>
-      <h2>ארבעה צעדים לשקט נפשי</h2>
-      <p class="lead">תהליך פשוט וברור, כדי שתדעו בכל רגע איפה התיק שלכם עומד.</p>
+<section class="process light" id="process" aria-labelledby="ps-title">
+  <div class="wrap process-grid">
+    <div class="process-head">
+      <div class="eyebrow reveal"><span class="idx">(04)</span>הדרך שלנו</div>
+      <h2 class="h2 reveal-lines" id="ps-title"><span class="line"><span class="line-inner">ארבעה צעדים</span></span><span class="line"><span class="line-inner" style="--d:.1s">לשקט נפשי.</span></span></h2>
+      <p class="reveal">תהליך ברור ושקוף, כדי שתדעו בכל רגע איפה התיק שלכם עומד – ומה הצעד הבא.</p>
+      <a href="#contact" class="btn btn-line magnetic reveal">מתחילים בשיחה
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
     </div>
-    <div class="steps">
-      <div class="step reveal"><div class="dot">1</div><h3>שיחת היכרות</h3><p>שיחה ראשונית ללא עלות, בה נבין את הסיפור והצרכים שלכם.</p></div>
-      <div class="step reveal d1"><div class="dot">2</div><h3>ניתוח ואסטרטגיה</h3><p>בחינה מעמיקה של המסמכים ובניית תוכנית פעולה מותאמת אישית.</p></div>
-      <div class="step reveal d2"><div class="dot">3</div><h3>ייצוג נחוש</h3><p>מו״מ, הליכים משפטיים וייצוג בבית המשפט – עם עדכונים שוטפים.</p></div>
-      <div class="step reveal d3"><div class="dot">4</div><h3>תוצאה וליווי</h3><p>השגת התוצאה הטובה ביותר, וליווי גם אחרי שהתיק נסגר.</p></div>
+    <div class="cards">
+      <article class="card" style="--i:0"><div class="card-top"><span class="card-num">01</span><span class="latin">Consultation</span></div><div><h3>שיחת היכרות</h3><p>שיחה ראשונית ללא עלות, שבה נקשיב לסיפור, נבין את הצרכים ונעשה סדר בתמונה.</p></div></article>
+      <article class="card" style="--i:1"><div class="card-top"><span class="card-num">02</span><span class="latin">Strategy</span></div><div><h3>ניתוח ואסטרטגיה</h3><p>בחינה מעמיקה של המסמכים והעובדות, ובניית תוכנית פעולה מותאמת אישית – עם לוחות זמנים ועלויות ברורים.</p></div></article>
+      <article class="card" style="--i:2"><div class="card-top"><span class="card-num">03</span><span class="latin">Representation</span></div><div><h3>ייצוג נחוש</h3><p>משא ומתן, הליכים משפטיים וייצוג בבית המשפט – עם עדכונים שוטפים ואפס הפתעות.</p></div></article>
+      <article class="card" style="--i:3"><div class="card-top"><span class="card-num">04</span><span class="latin">Resolution</span></div><div><h3>תוצאה וליווי</h3><p>השגת התוצאה הטובה ביותר עבורכם – וליווי שממשיך גם אחרי שהתיק נסגר.</p></div></article>
     </div>
   </div>
 </section>
 
 <!-- TESTIMONIALS -->
-<section id="reviews">
+<section class="testi" id="reviews" aria-labelledby="ts-title">
+  <span class="testi-mark" aria-hidden="true">״</span>
   <div class="wrap">
-    <div class="sec-head">
-      <div class="reveal"><span class="eyebrow">לקוחות ממליצים</span><h2>האמון שלכם<br>הוא ההישג שלנו</h2></div>
-      <p class="lead reveal d1">מאות לקוחות כבר בחרו בנו. הנה כמה מהמילים שהם השאירו.</p>
+    <div class="eyebrow reveal" id="ts-title"><span class="idx">(05)</span>מילים של לקוחות</div>
+    <div class="slides" id="slides">
+      <figure class="t-slide active">
+        <blockquote>״עו״ד חיראללה ליווה אותנו ברכישת הדירה הראשונה שלנו. הסביר כל סעיף בסבלנות, היה זמין בכל שעה – ומצא בעיה בחוזה שחסכה לנו עשרות אלפי שקלים.״</blockquote>
+        <figcaption class="t-meta"><span class="t-av">ר</span><div><b>רונית ואבי ל.</b><span>רכישת דירה · <span class="stars" aria-label="5 כוכבים">★★★★★</span></span></div></figcaption>
+      </figure>
+      <figure class="t-slide">
+        <blockquote>״הגעתי במצב לחוץ אחרי פיטורים. תוך חודשיים קיבלתי את כל הזכויות שמגיעות לי, ויותר. מקצועיות ויחס אנושי שלא פוגשים בכל מקום.״</blockquote>
+        <figcaption class="t-meta"><span class="t-av">מ</span><div><b>מוחמד ע.</b><span>דיני עבודה · <span class="stars" aria-label="5 כוכבים">★★★★★</span></span></div></figcaption>
+      </figure>
+      <figure class="t-slide">
+        <blockquote>״המשרד מלווה את החברה שלנו כבר חמש שנים בכל ההסכמים המסחריים. חדים, מהירים, ותמיד חושבים על האינטרס העסקי – לא רק על המשפטי.״</blockquote>
+        <figcaption class="t-meta"><span class="t-av">ד</span><div><b>דנה ש., מנכ״לית</b><span>משפט מסחרי · <span class="stars" aria-label="5 כוכבים">★★★★★</span></span></div></figcaption>
+      </figure>
     </div>
-    <div class="testi-grid">
-      <article class="testi reveal"><div class="q" aria-hidden="true">״</div>
-        <p>עו״ד איהאב ליווה אותנו ברכישת הדירה הראשונה שלנו. הסביר כל סעיף בסבלנות, היה זמין בכל שעה ומצא בעיה בחוזה שחסכה לנו עשרות אלפי שקלים.</p>
-        <footer><span class="avatar">ר</span><div><b>רונית ואבי ל.</b><span class="stars" aria-label="5 כוכבים">★★★★★</span></div></footer></article>
-      <article class="testi reveal d1"><div class="q" aria-hidden="true">״</div>
-        <p>הגעתי במצב לחוץ אחרי פיטורים. תוך חודשיים קיבלתי את כל הזכויות שמגיעות לי – ויותר. מקצועיות ויחס אנושי שלא פוגשים בכל מקום.</p>
-        <footer><span class="avatar">מ</span><div><b>מוחמד ע.</b><span class="stars" aria-label="5 כוכבים">★★★★★</span></div></footer></article>
-      <article class="testi reveal d2"><div class="q" aria-hidden="true">״</div>
-        <p>המשרד מלווה את החברה שלנו כבר חמש שנים בכל ההסכמים המסחריים. חדים, מהירים, ותמיד חושבים על האינטרס העסקי ולא רק על המשפטי.</p>
-        <footer><span class="avatar">ד</span><div><b>דנה ש., מנכ״לית</b><span class="stars" aria-label="5 כוכבים">★★★★★</span></div></footer></article>
+    <div class="t-ctrl">
+      <button class="t-btn" id="tNext" aria-label="ההמלצה הבאה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="t-btn" id="tPrev" aria-label="ההמלצה הקודמת"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <span class="t-count"><b id="tCur">01</b> / 03</span>
+      <span class="t-bar" id="tBar"><i></i></span>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq" id="faq">
+<section class="faq light" id="faq" aria-labelledby="fq-title">
   <div class="wrap faq-grid">
-    <div class="reveal">
-      <span class="eyebrow">שאלות נפוצות</span>
-      <h2>יש לכם שאלות?<br>יש לנו תשובות.</h2>
-      <p class="lead">לא מצאתם את מה שחיפשתם? אנחנו כאן בשבילכם בשיחה אחת.</p>
+    <div>
+      <div class="eyebrow reveal"><span class="idx">(06)</span>שאלות נפוצות</div>
+      <h2 class="h2 reveal-lines" id="fq-title"><span class="line"><span class="line-inner">יש לכם שאלות.</span></span><span class="line"><span class="line-inner" style="--d:.1s">יש לנו תשובות.</span></span></h2>
     </div>
-    <div class="faq-list reveal d1">
-      <details open><summary>האם פגישת הייעוץ הראשונה כרוכה בתשלום?<span class="plus" aria-hidden="true"></span></summary><p>שיחת ההיכרות הראשונית היא ללא עלות וללא התחייבות. בסופה תקבלו הערכה ראשונית של המצב ושל הדרכים האפשריות להתקדם.</p></details>
-      <details><summary>איך נקבע שכר הטרחה?<span class="plus" aria-hidden="true"></span></summary><p>שכר הטרחה נקבע מראש ובשקיפות מלאה – לפי שעה, מחיר קבוע לתיק או באחוזים מהזכייה (בתיקי נזיקין). הכול מוסכם בכתב לפני תחילת העבודה.</p></details>
-      <details><summary>כמה זמן לוקח לטפל בתיק?<span class="plus" aria-hidden="true"></span></summary><p>זה משתנה לפי סוג התיק ומורכבותו. כבר בפגישה הראשונה נציג לכם לוח זמנים משוער, ולאורך הדרך תקבלו עדכונים שוטפים.</p></details>
-      <details><summary>האם אפשר לקבל ייעוץ מרחוק?<span class="plus" aria-hidden="true"></span></summary><p>בהחלט. אנחנו מקיימים פגישות בזום ובטלפון, ומרבית המסמכים ניתנים לחתימה דיגיטלית – כך שאפשר לקבל שירות מלא מכל מקום בארץ.</p></details>
-      <details><summary>האם המידע שאמסור יישאר חסוי?<span class="plus" aria-hidden="true"></span></summary><p>כן. כל מידע שתמסרו מוגן בחיסיון עורך דין–לקוח, כבר מהשיחה הראשונה ועוד לפני שנחתם הסכם.</p></details>
+    <div class="faq-list reveal">
+      <details name="faq" open><summary><span class="latin">i.</span>האם פגישת הייעוץ הראשונה כרוכה בתשלום?<span class="pm" aria-hidden="true"></span></summary><p>שיחת ההיכרות הראשונית היא ללא עלות וללא התחייבות. בסופה תקבלו הערכה ראשונית של המצב ושל הדרכים האפשריות להתקדם.</p></details>
+      <details name="faq"><summary><span class="latin">ii.</span>איך נקבע שכר הטרחה?<span class="pm" aria-hidden="true"></span></summary><p>שכר הטרחה נקבע מראש ובשקיפות מלאה – לפי שעה, מחיר קבוע לתיק או באחוזים מהזכייה (בתיקי נזיקין). הכול מוסכם בכתב לפני תחילת העבודה.</p></details>
+      <details name="faq"><summary><span class="latin">iii.</span>כמה זמן לוקח לטפל בתיק?<span class="pm" aria-hidden="true"></span></summary><p>זה תלוי בסוג התיק ובמורכבותו. כבר בפגישה הראשונה נציג לוח זמנים משוער, ולאורך הדרך תקבלו עדכונים שוטפים.</p></details>
+      <details name="faq"><summary><span class="latin">iv.</span>אפשר לקבל ייעוץ מרחוק?<span class="pm" aria-hidden="true"></span></summary><p>בהחלט. אנחנו מקיימים פגישות בזום ובטלפון, ורוב המסמכים ניתנים לחתימה דיגיטלית – שירות מלא מכל מקום בארץ.</p></details>
+      <details name="faq"><summary><span class="latin">v.</span>המידע שאמסור יישאר חסוי?<span class="pm" aria-hidden="true"></span></summary><p>כן. כל מידע שתמסרו מוגן בחיסיון עורך דין–לקוח, כבר מהשיחה הראשונה ועוד לפני שנחתם הסכם.</p></details>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section class="contact on-ink" id="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <span class="eyebrow reveal">צרו קשר</span>
-      <h2 class="reveal d1">הצעד הראשון<br>מתחיל בשיחה אחת</h2>
-      <p class="lead reveal d2">ספרו לנו בקצרה מה קרה – ונחזור אליכם עם כיוון ברור. בלי מחויבות, בלי לחץ.</p>
-      <div class="contact-items">
-        <a class="c-item reveal" href="tel:+972500000000"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><div><small>טלפון</small><b dir="ltr">050-000-0000</b></div></a>
-        <a class="c-item reveal d1" href="mailto:office@example.com"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><div><small>אימייל</small><b dir="ltr">office@example.com</b></div></a>
-        <div class="c-item reveal d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><div><small>כתובת המשרד</small><b>רחוב הדוגמה 1, עיר</b></div></div>
-        <div class="c-item reveal d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><small>שעות פעילות</small><b>א׳–ה׳ 08:30–19:00 · ו׳ 09:00–13:00</b></div></div>
+<section class="contact" id="contact" aria-labelledby="ct-title">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="idx">(07)</span>צרו קשר</div>
+    <h2 class="contact-title reveal-lines" id="ct-title"><span class="line"><span class="line-inner">בואו</span></span><span class="line"><span class="line-inner gold-text" style="--d:.12s">נדבר.</span></span></h2>
+    <div class="contact-grid">
+      <div class="c-list reveal">
+        <a class="c-item" href="tel:+972500000000"><small>טלפון</small><b dir="ltr">050-000-0000</b></a>
+        <a class="c-item" href="mailto:office@example.com"><small>אימייל</small><b dir="ltr">office@example.com</b></a>
+        <div class="c-item"><small>כתובת המשרד</small><b>רחוב הדוגמה 1, עיר</b></div>
+        <div class="c-item"><small>שעות פעילות</small><b>א׳–ה׳ 08:30–19:00</b></div>
       </div>
+      <form class="form reveal" id="contactForm" novalidate style="--d:.1s">
+        <div class="f"><input id="c-name" name="name" autocomplete="name" placeholder=" " required><label for="c-name">שם מלא</label></div>
+        <div class="f"><input id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder=" " required><label for="c-phone">טלפון</label></div>
+        <div class="f full"><input id="c-email" name="email" type="email" autocomplete="email" placeholder=" " dir="auto"><label for="c-email">אימייל (לא חובה)</label></div>
+        <fieldset class="full" style="border:0">
+          <legend class="chips-label">במה נוכל לעזור?</legend>
+          <div class="chips">
+            <label><input type="radio" name="topic" value="מקרקעין" checked><span>מקרקעין</span></label>
+            <label><input type="radio" name="topic" value="משפחה"><span>משפחה וירושה</span></label>
+            <label><input type="radio" name="topic" value="פלילי"><span>פלילי</span></label>
+            <label><input type="radio" name="topic" value="עבודה"><span>עבודה</span></label>
+            <label><input type="radio" name="topic" value="מסחרי"><span>מסחרי</span></label>
+            <label><input type="radio" name="topic" value="נזיקין"><span>נזיקין</span></label>
+          </div>
+        </fieldset>
+        <div class="f full"><textarea id="c-msg" name="message" rows="3" placeholder=" "></textarea><label for="c-msg">ספרו לנו בקצרה</label></div>
+        <div class="form-foot full">
+          <small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>הפרטים מוגנים בחיסיון עו״ד–לקוח</small>
+          <button type="submit" class="btn btn-gold magnetic">שליחה
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        </div>
+        <div class="form-ok" role="status" aria-live="polite"><h3 class="gold-text">תודה, קיבלנו.</h3><p>עורך דין מהמשרד יחזור אליכם בשעות הקרובות.</p></div>
+      </form>
     </div>
-
-    <form class="consult reveal d1" id="contactForm" novalidate aria-labelledby="contactFormTitle">
-      <div class="form-body">
-        <h2 id="contactFormTitle">השאירו פרטים</h2>
-        <p class="sub">עורך דין יחזור אליכם תוך שעות ספורות.</p>
-        <div class="field"><label for="c-name">שם מלא</label><input id="c-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="c-phone">טלפון</label><input id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
-        <div class="field"><label for="c-email">אימייל (לא חובה)</label><input id="c-email" name="email" type="email" autocomplete="email" dir="ltr"></div>
-        <div class="field"><label for="c-msg">ספרו לנו בקצרה</label><textarea id="c-msg" name="message" rows="4"></textarea></div>
-        <button type="submit" class="btn btn-gold">שליחה</button>
-        <p class="fine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>הפרטים מוגנים בחיסיון עו״ד–לקוח</p>
-      </div>
-      <div class="form-ok" role="status" aria-live="polite">
-        <div class="check"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
-        <h3>תודה, קיבלנו!</h3>
-        <p>עורך דין מהצוות יחזור אליכם בהקדם.</p>
-      </div>
-    </form>
   </div>
 </section>
 </main>
@@ -525,72 +668,207 @@ a.c-item:hover{border-color:rgba(201,164,92,.5);background:rgba(201,164,92,.05)}
 <footer class="footer">
   <div class="wrap">
     <div class="footer-top">
-      <a href="#top" class="brand"><span class="brand-mark">א</span><span class="brand-text"><b>איהאב ושות׳</b><span>משרד עורכי דין</span></span></a>
-      <ul class="footer-links">
-        <li><a href="#areas">תחומי עיסוק</a></li><li><a href="#about">אודות</a></li><li><a href="#process">תהליך</a></li><li><a href="#faq">שאלות נפוצות</a></li><li><a href="#contact">צור קשר</a></li>
+      <a href="#top" class="brand"><span class="brand-mark">א</span><span><b>איהאב חיראללה</b><small>משרד עורכי דין</small></span></a>
+      <ul class="f-links">
+        <li><a href="#practice">תחומי עיסוק</a></li><li><a href="#about">המייסד</a></li><li><a href="#process">הדרך שלנו</a></li><li><a href="#faq">שאלות נפוצות</a></li><li><a href="#contact">צרו קשר</a></li>
       </ul>
     </div>
+    <div class="wordmark" aria-hidden="true"><span class="gold-text">חיראללה</span></div>
     <div class="footer-bottom">
-      <span>© <span id="year">2026</span> איהאב ושות׳ – משרד עורכי דין. כל הזכויות שמורות.</span>
+      <span>© <span id="year">2026</span> איהאב חיראללה – משרד עורכי דין. כל הזכויות שמורות.</span>
       <span>האמור באתר אינו מהווה ייעוץ משפטי.</span>
     </div>
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/972500000000" target="_blank" rel="noopener" aria-label="שלחו הודעת וואטסאפ">
+<a class="wa magnetic" href="https://wa.me/972500000000" target="_blank" rel="noopener" aria-label="שלחו הודעת וואטסאפ">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.9L0 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg>
 </a>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 (function(){
-  var header=document.getElementById('header');
-  function onScroll(){header.classList.toggle('scrolled',window.scrollY>30)}
-  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  window.__siteReady = true;
+  var html=document.documentElement, body=document.body;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=matchMedia('(pointer: fine)').matches && innerWidth>900;
+  var hasGsap=!!(window.gsap && window.ScrollTrigger);
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
 
-  var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
-  function setMenu(open){links.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'סגירת תפריט':'פתיחת תפריט');document.body.style.overflow=open?'hidden':''}
-  burger.addEventListener('click',function(){setMenu(!links.classList.contains('open'))});
-  links.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
-
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function countUp(el){
-    var target=+el.dataset.count,suffix=el.dataset.suffix||'';
-    if(reduce){el.textContent=target.toLocaleString('he-IL')+suffix;return}
-    var start=null,dur=1600;
-    function tick(t){if(!start)start=t;var p=Math.min((t-start)/dur,1),e=1-Math.pow(1-p,3);
-      el.textContent=Math.round(target*e).toLocaleString('he-IL')+suffix;if(p<1)requestAnimationFrame(tick)}
-    requestAnimationFrame(tick);
-  }
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){
-      if(!en.isIntersecting)return;
-      en.target.classList.add('in');
-      if(en.target.dataset.count)countUp(en.target);
-      io.unobserve(en.target);
-    })},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
-    document.querySelectorAll('.reveal,[data-count]').forEach(function(el){io.observe(el)});
-  }else{
-    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
-    document.querySelectorAll('[data-count]').forEach(countUp);
-  }
-
-  document.querySelectorAll('form.consult').forEach(function(form){
-    form.addEventListener('submit',function(e){
-      e.preventDefault();
-      var ok=true;
-      form.querySelectorAll('[required]').forEach(function(inp){
-        var valid=inp.value.trim()!=='' && (inp.type!=='tel'||/^[0-9+\-\s()]{9,}$/.test(inp.value.trim()));
-        inp.setAttribute('aria-invalid',!valid);
-        if(!valid&&ok){inp.focus();ok=false}
+  /* split statement into words for scroll highlight */
+  var st=$('#statementText');
+  if(st){
+    var frag=document.createDocumentFragment();
+    Array.prototype.slice.call(st.childNodes).forEach(function(node){
+      var isHl=node.nodeType===1, text=node.textContent;
+      text.split(/(\s+)/).forEach(function(part){
+        if(!part) return;
+        if(/^\s+$/.test(part)){ frag.appendChild(document.createTextNode(part)); return; }
+        var s=document.createElement('span'); s.className='w'+(isHl?' hl':''); s.textContent=part; frag.appendChild(s);
       });
-      if(!ok)return;
-      // TODO: חברו כאן שליחה לשרת / CRM / אימייל
-      form.classList.add('sent');
+    });
+    st.textContent=''; st.appendChild(frag);
+  }
+
+  /* smooth scroll */
+  var lenis=null;
+  if(!reduce && window.Lenis){
+    lenis=new Lenis({duration:1.2,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))},smoothWheel:true});
+    if(hasGsap){ lenis.on('scroll',ScrollTrigger.update); gsap.ticker.add(function(t){lenis.raf(t*1000)}); gsap.ticker.lagSmoothing(0); }
+    else { (function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(); }
+    lenis.stop();
+  }
+
+  /* loader */
+  var loader=$('#loader'), cnt=$('#loaderCount'), t0=null, dur=reduce?150:1700;
+  function tick(t){
+    if(!t0) t0=t;
+    var p=Math.min((t-t0)/dur,1), e=1-Math.pow(1-p,3);
+    cnt.textContent=String(Math.round(e*100)).padStart(3,'0');
+    loader.style.setProperty('--p',e);
+    if(p<1) requestAnimationFrame(tick); else done();
+  }
+  function done(){
+    loader.classList.add('done'); body.classList.add('loaded');
+    if(lenis) lenis.start();
+    setTimeout(function(){ loader.remove(); }, 1500);
+  }
+  requestAnimationFrame(tick);
+
+  /* header, progress */
+  var header=$('#header'), prog=$('#progress'), lastY=0, menuOpen=false;
+  function onScroll(y){
+    header.classList.toggle('scrolled', y>40);
+    if(!menuOpen){ if(y>lastY+6 && y>400) header.classList.add('hide'); else if(y<lastY-6) header.classList.remove('hide'); }
+    lastY=y;
+    var max=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(max>0?y/max:0)+')';
+  }
+  if(lenis) lenis.on('scroll',function(e){onScroll(e.scroll)});
+  else addEventListener('scroll',function(){onScroll(scrollY)},{passive:true});
+  onScroll(scrollY);
+
+  /* menu */
+  var burger=$('#burger'), menu=$('#menu');
+  function setMenu(open){
+    menuOpen=open; menu.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open); burger.setAttribute('aria-label',open?'סגירת תפריט':'פתיחת תפריט');
+    header.classList.remove('hide');
+    if(lenis){ open?lenis.stop():lenis.start(); } else body.style.overflow=open?'hidden':'';
+  }
+  burger.addEventListener('click',function(){setMenu(!menuOpen)});
+  addEventListener('keydown',function(e){ if(e.key==='Escape' && menuOpen) setMenu(false); });
+
+  /* anchors */
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var target=document.querySelector(id); if(!target) return;
+      e.preventDefault(); if(menuOpen) setMenu(false);
+      if(lenis) lenis.scrollTo(target,{offset:id==='#top'?0:-70,duration:1.6});
+      else target.scrollIntoView({behavior:reduce?'auto':'smooth'});
+      if(id==='#main'){ target.setAttribute('tabindex','-1'); target.focus({preventScroll:true}); }
     });
   });
 
-  document.getElementById('year').textContent=new Date().getFullYear();
+  /* reveals */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        en.target.classList.add('in');
+        $$('[data-count]',en.target).forEach(countUp);
+        io.unobserve(en.target);
+      });
+    },{threshold:.12,rootMargin:'0px 0px -60px 0px'});
+    $$('.reveal,.reveal-lines').forEach(function(el){io.observe(el)});
+  } else { $$('.reveal,.reveal-lines').forEach(function(el){el.classList.add('in')}); }
+
+  function countUp(el){
+    if(el.dataset.done) return; el.dataset.done=1;
+    var target=+el.dataset.count, suf=el.dataset.suffix||'';
+    if(reduce){ el.textContent=target.toLocaleString('en-US')+suf; return; }
+    var s=null; (function f(t){ if(!s)s=t; var p=Math.min((t-s)/2000,1), e=1-Math.pow(1-p,4);
+      el.textContent=Math.round(target*e).toLocaleString('en-US')+suf; if(p<1) requestAnimationFrame(f); })(performance.now());
+  }
+
+  /* cursor + magnetic + preview (desktop) */
+  if(fine && !reduce){
+    var cur=$('#cursor'), mx=innerWidth/2, my=innerHeight/2, cx=mx, cy=my;
+    var pv=$('#preview'), px=mx, py=my;
+    addEventListener('mousemove',function(e){ mx=e.clientX; my=e.clientY; body.classList.add('has-cursor'); },{passive:true});
+    document.addEventListener('mouseleave',function(){ body.classList.remove('has-cursor'); });
+    (function loop(){
+      cx+=(mx-cx)*.2; cy+=(my-cy)*.2; cur.style.transform='translate3d('+cx+'px,'+cy+'px,0)';
+      px+=(mx-px)*.1; py+=(my-py)*.1; pv.style.transform='translate3d('+px+'px,'+py+'px,0) rotate('+((mx-px)*.04)+'deg)';
+      requestAnimationFrame(loop);
+    })();
+    $$('a,button,summary,.chips label').forEach(function(el){
+      el.addEventListener('mouseenter',function(){cur.classList.add('hover')});
+      el.addEventListener('mouseleave',function(){cur.classList.remove('hover')});
+    });
+    $$('.magnetic').forEach(function(el){
+      el.addEventListener('mousemove',function(e){ var r=el.getBoundingClientRect();
+        el.style.transform='translate('+((e.clientX-r.left-r.width/2)*.28)+'px,'+((e.clientY-r.top-r.height/2)*.38)+'px)'; });
+      el.addEventListener('mouseleave',function(){ el.style.transform=''; });
+    });
+    var pvNum=$('.pv-num',pv), pvTitle=$('.pv-title',pv);
+    $$('.p-row').forEach(function(r){
+      r.addEventListener('mouseenter',function(){ pvNum.textContent=r.dataset.num; pvTitle.textContent=r.dataset.title; pv.classList.add('show'); cur.classList.remove('hover'); });
+      r.addEventListener('mouseleave',function(){ pv.classList.remove('show'); });
+    });
+  }
+
+  /* scroll-driven effects */
+  if(hasGsap && !reduce){
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.fromTo('#statementText .w',{opacity:.12},{opacity:1,stagger:.06,ease:'none',
+      scrollTrigger:{trigger:'#statementText',start:'top 80%',end:'bottom 50%',scrub:true}});
+    gsap.to('.emblem',{yPercent:-30,rotate:-25,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.to('.hero-title',{yPercent:18,opacity:.25,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.fromTo('.arch-inner',{yPercent:-7},{yPercent:7,ease:'none',scrollTrigger:{trigger:'.arch',start:'top bottom',end:'bottom top',scrub:true}});
+    gsap.fromTo('.marquee-track',{x:0},{x:-200,ease:'none',scrollTrigger:{trigger:'.marquee',start:'top bottom',end:'bottom top',scrub:true}});
+    $$('.card').forEach(function(c,i,arr){
+      if(i===arr.length-1) return;
+      gsap.to(c,{scale:.94,opacity:.55,ease:'none',scrollTrigger:{trigger:arr[i+1],start:'top 85%',end:'top 30%',scrub:true}});
+    });
+    gsap.fromTo('.wordmark span',{yPercent:70},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.footer',start:'top bottom',end:'bottom bottom',scrub:true}});
+  }
+
+  /* testimonials */
+  var slides=$$('.t-slide'), si=0, timer=null, bar=$('#tBar'), curEl=$('#tCur'), paused=false;
+  function go(n){
+    slides[si].classList.remove('active'); si=(n+slides.length)%slides.length; slides[si].classList.add('active');
+    curEl.textContent=String(si+1).padStart(2,'0');
+    bar.classList.remove('run'); void bar.offsetWidth; if(!reduce) bar.classList.add('run');
+    schedule();
+  }
+  function schedule(){ clearTimeout(timer); if(!reduce && !paused) timer=setTimeout(function(){go(si+1)},8000); }
+  $('#tNext').addEventListener('click',function(){go(si+1)});
+  $('#tPrev').addEventListener('click',function(){go(si-1)});
+  var tsec=$('#reviews');
+  tsec.addEventListener('mouseenter',function(){paused=true;clearTimeout(timer)});
+  tsec.addEventListener('mouseleave',function(){paused=false;go(si)});
+  tsec.addEventListener('focusin',function(){paused=true;clearTimeout(timer)});
+  go(0);
+
+  /* form */
+  var form=$('#contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); var ok=true;
+    $$('[required]',form).forEach(function(inp){
+      var v=inp.value.trim(), valid=v!=='' && (inp.type!=='tel' || /^[0-9+\-\s()]{9,}$/.test(v));
+      inp.setAttribute('aria-invalid',!valid); if(!valid && ok){ inp.focus(); ok=false; }
+    });
+    if(!ok) return;
+    // TODO: לחבר כאן שליחה לאימייל / CRM
+    form.classList.add('sent');
+    if(lenis) lenis.scrollTo(form,{offset:-160});
+  });
+
+  $('#year').textContent=new Date().getFullYear();
 })();
 </script>
 </body>
